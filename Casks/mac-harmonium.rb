@@ -1,6 +1,6 @@
 cask "mac-harmonium" do
-  version "1.1"
-  sha256 "b964469550bd628a92962f8e150afdf900f1294743e6ac574291ce03606363a0"
+  version "1.2"
+  sha256 "a90128f6730de3e5bc44e02dcab1bf8abfccfa279555409319cacb2669faaa33"
 
   url "https://github.com/sj9911/Mac-Harmonium/releases/download/v#{version}/Mac-Harmonium.dmg"
   name "Mac Harmonium"
